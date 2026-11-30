@@ -17,8 +17,8 @@
 // 2.Compare the middle of the search space with the key.
 // 3.If the key is found at middle, the process is terminated.
 // 4.If the key is not found at middle, choose which half will be used as the next search space.
-// -> If the key is smaller than the middle, then the left side is used for next search.
-// -> If the key is larger than the middle, then the right side is used for next search.
+// -> If the key is smaller than the mid, then the left side is used for next search.
+// -> If the key is larger than the mid, then the right side is used for next search.
 // 5.This process is continued until the key is found or the total search space is exhausted.
 
 // BINARY SEARCH IMPLEMENTATIONS
@@ -74,6 +74,12 @@ function binarySearchRecursive(arr, l, r, target) {
     return binarySearchRecursive(arr, l, mid + 1, target);
   }
 }
+
+// BINARY SEARCH PROBLEMS:
+// 1. Searching in bitonic array. A bitonic array is an array represent one
+// that has got the first part rising and the second part descending. e.g [1, 2, 3, 4, 5, 1, 3]
+// To apply binary search in such an array, we first locate the peak of the array , the perform binary search
+// on either side of the peak.One for the increasing sub-array and one for decreasing sub-array.
 
 // 1. Given a positive integer n, find its square root. If n is not a perfect square, then return floor of √n.
 // SOLUTION

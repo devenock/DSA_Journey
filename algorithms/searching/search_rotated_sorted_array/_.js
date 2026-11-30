@@ -42,7 +42,7 @@ function searchRotatedArray(nums, target) {
       }
     } else {
       // now compare the mid value with the right value
-      if (nums[mid] < target && target <= nums[r]) {
+      if (nums[mid] < target && target <= nums[right]) {
         left = mid + 1;
       } else {
         right = mid - 1;
